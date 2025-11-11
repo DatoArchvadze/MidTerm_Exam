@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Product"
+    android:background="#F8F8F8">
+
+
+    <EditText
+        android:id="@+id/editText"
+        android:layout_width="266dp"
+        android:layout_height="45dp"
+        android:layout_marginLeft="24dp"
+        android:layout_marginTop="60dp"
+        android:background="@drawable/search_shape"
+        android:drawableStart="@drawable/ic_search"
+        android:drawablePadding="8dp"
+        android:fontFamily="@font/poppinsregular"
+        android:hint="Search"
+        android:inputType="text"
+        android:paddingLeft="20dp"
+        android:textColorHint="#BABABA"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:background="@drawable/shopping_cart2"
+        android:drawableStart="@drawable/shopping_cart"
+        android:paddingStart="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.526"
+        app:layout_constraintStart_toEndOf="@+id/editText"
+        app:layout_constraintTop_toTopOf="@+id/editText" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView"
+        android:layout_width="293dp"
+        android:layout_height="176dp"
+        android:layout_marginTop="16dp"
+        app:cardCornerRadius="6dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/editText">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/oil" />
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+    android:layout_marginTop="13dp"
+    android:id="@+id/button_2_1"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    app:layout_constraintStart_toStartOf="@+id/cardView"
+    app:layout_constraintTop_toBottomOf="@+id/cardView"
+    android:text="offical store"
+    android:fontFamily="@font/poppinsregular"
+    android:textSize="14sp"
+    android:paddingHorizontal="10dp"
+    android:textColor="#FFFFFF"
+    android:background="@drawable/second_activity_button" />
+
+    <TextView
+        android:id="@+id/button_2_2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/second_activity_button"
+        android:fontFamily="@font/poppinsregular"
+        android:paddingHorizontal="10dp"
+        android:text="free delivery"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:backgroundTint="#0418CE"
+        app:layout_constraintStart_toEndOf="@+id/button_2_1"
+        app:layout_constraintTop_toTopOf="@+id/button_2_1"
+        android:layout_marginLeft="10dp" />
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="17dp"
+        android:fontFamily="@font/poppinsregular"
+        android:gravity="start"
+        android:text="Discusses the factors that make a logo successful by analyzing the research, brainstorming, sketching, and stylistic experiments that led to its development"
+        android:textColor="#808080"
+        android:textFontWeight="400"
+        android:textSize="13sp"
+        app:layout_constraintEnd_toEndOf="@+id/cardView"
+        app:layout_constraintStart_toStartOf="@id/cardView"
+        app:layout_constraintTop_toBottomOf="@+id/button_2_1" />
+
+    <TextView
+        android:id="@+id/priceTag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:fontFamily="@font/poppinsregular"
+        android:text="120"
+        android:textColor="#000000"
+        android:textFontWeight="500"
+        android:textSize="19sp"
+        app:layout_constraintStart_toStartOf="@+id/textView3"
+        app:layout_constraintTop_toBottomOf="@+id/textView3" />
+
+    <TextView
+        android:id="@+id/textView6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/poppinsregular"
+        android:text="$"
+        android:textColor="#000000"
+        android:textFontWeight="500"
+        android:textSize="13sp"
+        app:layout_constraintBottom_toBottomOf="@+id/priceTag"
+        app:layout_constraintStart_toEndOf="@+id/priceTag"
+        app:layout_constraintTop_toTopOf="@+id/priceTag" />
+
+    <TextView
+        android:id="@+id/oldPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/poppinsregular"
+        android:text="149"
+        android:layout_marginLeft="12dp"
+        android:textColor="#5B5959"
+        android:textFontWeight="400"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="@+id/priceTag"
+        app:layout_constraintStart_toEndOf="@+id/textView6"
+        app:layout_constraintTop_toTopOf="@+id/priceTag" />
+
+    <TextView
+        android:id="@+id/textView5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/poppinsregular"
+        android:text="$"
+        android:textColor="#5B5959"
+        android:textFontWeight="400"
+        android:textSize="13sp"
+        app:layout_constraintBottom_toBottomOf="@+id/oldPrice"
+        app:layout_constraintStart_toEndOf="@+id/oldPrice"
+        app:layout_constraintTop_toTopOf="@+id/oldPrice" />
+
+    <TextView
+        android:id="@+id/button_2_3"
+        android:layout_width="0dp"
+        android:layout_marginTop="16dp"
+        android:padding="10dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/second_activity_button"
+        android:fontFamily="@font/poppinsregular"
+        android:paddingHorizontal="10dp"
+        android:text="Offers"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        app:layout_constraintEnd_toEndOf="@+id/textView3"
+        app:layout_constraintStart_toStartOf="@+id/priceTag"
+        app:layout_constraintTop_toBottomOf="@+id/priceTag" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:outlineSpotShadowColor="@color/black"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"
+        app:cardCornerRadius="6dp"
+        app:layout_constraintEnd_toEndOf="@+id/cardView"
+        app:layout_constraintStart_toStartOf="@+id/cardView"
+        app:layout_constraintTop_toBottomOf="@+id/button_2_3">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="13dp"
+                android:drawableStart="@drawable/arrow"
+                android:drawablePadding="16.9dp"
+                android:fontFamily="@font/poppinsregular"
+                android:text="Various Installment Options"
+                android:textColor="#000000"
+                android:textFontWeight="400"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+                android:layout_marginStart="13dp"
+                android:layout_marginTop="16dp"
+                android:drawableStart="@drawable/arrow"
+                android:drawablePadding="16.9dp"
+                android:fontFamily="@font/poppinsregular"
+                android:text="Monthly Installment"
+                android:textColor="#000000"
+                android:textFontWeight="400"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+                android:layout_marginStart="13dp"
+                android:layout_marginTop="16dp"
+                android:drawableStart="@drawable/arrow"
+                android:drawablePadding="16.9dp"
+                android:fontFamily="@font/poppinsregular"
+                android:text="Jumia Birthday"
+                android:textColor="#000000"
+                android:textFontWeight="400"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:layout_marginRight="16dp"
+        android:clickable="true"
+        android:layout_marginTop="40dp"
+        android:id="@+id/btnAddCart"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/second_activity_button"
+        android:fontFamily="@font/poppinsregular"
+        android:gravity="center"
+        android:padding="10dp"
+        android:paddingHorizontal="10dp"
+        android:text="Add To Cart"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        app:layout_constraintEnd_toStartOf="@+id/textView8"
+        app:layout_constraintStart_toStartOf="@+id/cardView2"
+        app:layout_constraintTop_toBottomOf="@+id/cardView2" />
+
+    <TextView
+        android:layout_marginRight="16dp"
+        android:id="@+id/textView8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/ic_call"
+        app:layout_constraintBottom_toBottomOf="@+id/btnAddCart"
+        app:layout_constraintEnd_toStartOf="@+id/textView9"
+        app:layout_constraintTop_toTopOf="@+id/btnAddCart" />
+
+    <TextView
+        android:id="@+id/textView9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/ic_home"
+        app:layout_constraintBottom_toBottomOf="@+id/btnAddCart"
+        app:layout_constraintEnd_toEndOf="@+id/cardView2"
+        app:layout_constraintTop_toTopOf="@+id/btnAddCart" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
